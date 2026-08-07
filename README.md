@@ -1,39 +1,37 @@
-# 📊 Retail Business Sales Dashboard
+📊 HR Analytics Dashboard
 
-<img width="658" height="332" alt="Dashboard pngg" src="https://github.com/user-attachments/assets/a2fd467b-6894-4af9-9448-46ee9590eb90" />
+![Dashboard Preview](Dashboard.png)
 
-
-> An interactive **Retail Business Sales Dashboard** built using **Power BI**, **SQL Server**, and **Microsoft Excel** to analyze sales performance, regional revenue, product profitability, and business trends through interactive visualizations.
+An interactive **HR Analytics Dashboard** built using **Power BI**, **SQL Server**, and **Microsoft Excel** to analyze employee performance, workforce distribution, salary insights, attrition trends, and HR metrics through interactive visualizations.
 
 ---
 
 📌 Project Overview
 
-The **Retail Business Sales Dashboard** is a Business Intelligence project designed to transform raw retail sales data into meaningful insights. The dashboard enables users to monitor sales performance, compare regional revenue, evaluate product categories, and identify high-profit products to support data-driven business decisions.
+The **HR Analytics Dashboard** is a Business Intelligence project designed to transform raw employee data into meaningful insights. The dashboard enables HR professionals to monitor workforce performance, analyze salary distribution, evaluate employee demographics, and understand attrition trends to support data-driven HR decisions.
 
 ---
 
 🎯 Project Objectives
 
-- Analyze overall retail sales performance.
-- Compare revenue across different regions.
-- Identify top-performing product categories.
-- Track quarterly revenue trends.
-- Determine the most profitable products.
-- Present business insights using interactive Power BI dashboards.
+- Analyze employee demographics.
+- Monitor salary and bonus distribution.
+- Understand employee attrition trends.
+- Compare department-wise performance.
+- Visualize employee distribution by city and gender.
+- Present HR insights using interactive Power BI dashboards.
 
 ---
 
-# 📷 Dashboard Preview
+📷 Dashboard Preview
 
-## Retail Business Sales Dashboard
+## HR Analytics Dashboard
 
-<img width="658" height="332" alt="Dashboard pngg" src="https://github.com/user-attachments/assets/771a7cac-655d-4ff0-bbb4-eff516a4a200" />
-
+![Dashboard](Dashboard.png)
 
 ---
 
-# 🛠️ Tools & Technologies
+🛠️ Tools & Technologies
 
 | Tool | Purpose |
 |------|---------|
@@ -41,24 +39,25 @@ The **Retail Business Sales Dashboard** is a Business Intelligence project desig
 | SQL Server | Data Storage & Analysis |
 | SQL Server Management Studio (SSMS) | SQL Queries |
 | Microsoft Excel | Dataset Preparation |
+| DAX | KPI Calculations |
 
 ---
 
-# 📂 Project Structure
+📂 Project Structure
 
-```text
-Retail-Business-Sales-Dashboard/
+
+HR-Analytics-Dashboard/
 │
 ├── Dataset/
-│   └── RetailSales.xlsx
+│   └── HR_Analytics.csv
 │
 ├── SQL/
-│   ├── CreateDatabase.sql
-│   ├── CreateTable.sql
-│   └── Analysis.sql
+│   ├── Create_Database.sql
+│   ├── Create_Table.sql
+│   └── HR_Queries.sql
 │
-├── PowerBI/
-│   └── Retail_Business_Sales_Dashboard.pbix
+├── Dashboard/
+│   └── HR_Analytics_Dashboard.pbix
 │
 ├── Images/
 │   └── Dashboard.png
@@ -71,89 +70,111 @@ Retail-Business-Sales-Dashboard/
 
 ---
 
-# 📊 Dashboard Features
+📊 Dashboard Features
 
-- 📍 Revenue by Region
-- 📦 Revenue by Category
-- 📈 Quarterly Revenue Trend
-- 💰 Top Product by Profit
+- 👥 Total Employees
+- 💰 Average Salary
+- 🎁 Average Bonus
+- 📊 Employees by Department
+- 🌍 Employees by City
+- 🚻 Employees by Gender
+- ⭐ Performance Rating Analysis
+- 💼 Average Salary by Department
 - 🎛️ Interactive Filters and Slicers
-- 📊 Business Performance Analysis
 
 ---
 
-# 📈 Key Performance Indicators (KPIs)
+📈 Key Performance Indicators (KPIs)
 
-- Revenue by Region
-- Revenue by Category
-- Quarterly Revenue Trend
-- Top Product by Profit
-- Regional Sales Comparison
+- Total Employees
+- Average Salary
+- Average Bonus
+- Gender Distribution
+- Department-wise Employee Count
+- City-wise Employee Count
+- Performance Rating Distribution
+- Average Salary by Department
 
 ---
 
-# 📉 Visualizations Used
+📉 Visualizations Used
 
+- KPI Cards
 - Pie Chart
 - Clustered Bar Chart
-- Line Chart
 - Column Chart
+- Donut Chart
 - Interactive Slicers
 
 ---
 
-# 🗄️ SQL Analysis
+🗄️ SQL Analysis
 
 SQL Server was used to:
 
-- Create the project database.
-- Store retail sales data.
-- Retrieve business insights using SQL queries.
-- Perform revenue and product analysis.
+- Create the HR Analytics database.
+- Store employee information.
+- Retrieve HR insights using SQL queries.
+- Analyze salary and employee performance.
 - Support Power BI reporting.
 
----
+📌 Key Business Insights
 
-# 📌 Key Business Insights
+- Total Employees: **500**
+- Average Salary: **70K**
+- Average Bonus: **8.8K**
+- Sales & IT departments have the highest employee count.
+- Performance ratings help identify top-performing employees.
+- Interactive filters enable department-wise and gender-wise analysis.
 
-- South region generated the highest revenue.
-- Electronics category contributed the largest share of sales.
-- Laptop was the highest profit-generating product.
-- Quarter 2 recorded the highest revenue compared to other quarters.
-- Interactive filters allow users to analyze data based on business requirements.
+🚀 How to Run the Project
 
----
+Step 1
 
-# 🚀 How to Run the Project
-
-### Step 1
 Download or clone this repository.
 
-### Step 2
-Open **Retail_Business_Sales_Dashboard.pbix** using **Power BI Desktop**.
+Step 2
 
-### Step 3
-Reconnect the Excel dataset if prompted.
+Open **SQL Server Management Studio (SSMS)**.
 
-### Step 4
+Step 3
+
+Run **Create_Database.sql** and **Create_Table.sql**.
+
+Step 4
+
+Import **HR_Analytics.csv** into SQL Server.
+
+Step 5
+
+Open **HR_Analytics_Dashboard.pbix** using **Power BI Desktop**.
+
+Step 6
+
+Reconnect the SQL Server data source if prompted.
+
+Step 7
+
 Click **Refresh** to load the latest data.
 
-### Step 5
+Step 8
+
 Explore the dashboard using the available filters and visualizations.
 
 ---
 
-# 📌 Future Improvements
+📌 Future Improvements
 
-- Sales Forecasting
-- Customer Analysis Dashboard
-- Inventory Performance Dashboard
-- Profit Margin Analysis
+- Employee Attrition Prediction
+- HR Forecasting Dashboard
+- Recruitment Analytics
+- Employee Satisfaction Analysis
+- Leave & Attendance Dashboard
 - Time Intelligence Dashboard
 
 ---
 
-# 👩‍💻 Author
+👩‍💻 Author
 
 **Sreeja Vallamsetla**
 
@@ -161,18 +182,17 @@ Explore the dashboard using the available filters and visualizations.
 
 💼 Aspiring Data Analyst
 
-### Skills
+Skills
 
 - Power BI
 - SQL Server
 - Microsoft Excel
+- DAX
 - Data Visualization
 - Business Intelligence
 - Dashboard Development
 
----
-
-# ⭐ Support
+⭐ Support
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
 
