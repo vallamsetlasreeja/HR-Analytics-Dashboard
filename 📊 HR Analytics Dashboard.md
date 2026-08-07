@@ -2,7 +2,8 @@
 
 
 
-!\[Dashboard Preview](Dashboard.png)
+<img width="658" height="332" alt="Dashboard pngg" src="https://github.com/user-attachments/assets/e256507b-d34c-4d4c-aa33-51deb34306b4" />
+
 
 
 
@@ -56,7 +57,8 @@ The \*\*HR Analytics Dashboard\*\* is a Business Intelligence project designed t
 
 
 
-!\[Dashboard](Dashboard.png)
+<img width="658" height="332" alt="Dashboard pngg" src="https://github.com/user-attachments/assets/7b7bb2bb-a740-4122-b375-1ccb8c33e23f" />
+
 
 
 
