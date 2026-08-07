@@ -1,6 +1,7 @@
 # 📊 Retail Business Sales Dashboard
 
-![Dashboard Preview](Dashboard.png)
+<img width="658" height="332" alt="Dashboard pngg" src="https://github.com/user-attachments/assets/a2fd467b-6894-4af9-9448-46ee9590eb90" />
+
 
 > An interactive **Retail Business Sales Dashboard** built using **Power BI**, **SQL Server**, and **Microsoft Excel** to analyze sales performance, regional revenue, product profitability, and business trends through interactive visualizations.
 
@@ -27,7 +28,8 @@ The **Retail Business Sales Dashboard** is a Business Intelligence project desig
 
 ## Retail Business Sales Dashboard
 
-![Dashboard](Dashboard.png)
+<img width="658" height="332" alt="Dashboard pngg" src="https://github.com/user-attachments/assets/771a7cac-655d-4ff0-bbb4-eff516a4a200" />
+
 
 ---
 
